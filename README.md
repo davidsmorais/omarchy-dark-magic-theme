@@ -47,7 +47,7 @@ omarchy theme set "Dark Magic"
 - `waybar.css` - Waybar status bar palette styling
 - `zed.json` & `zed/themes/` - Zed editor theme configuration
 - `zen.css` - Zen Browser color styling
-- `backgrounds/` - Theme backgrounds including signature `dark-magic.webp`
+- `backgrounds/` - Theme backgrounds: animated `1-dark-wizard.mp4` (default) and `2-pixel-art.mp4`, plus stills including `dark-magic.webp`. Backgrounds load in filename order, so the first one is the default; cycle with `omarchy theme bg next`
 - `terminal-backgrounds/` - 5 high-res shroom wallpapers
 
 ## Credits
